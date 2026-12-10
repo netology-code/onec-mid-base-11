@@ -9,4 +9,5 @@
   <includeHelpInContents>true</includeHelpInContents>
   <content>Catalog.ДК_КонтактныеЛица</content>
   <content>Catalog.ДК_Должности</content>
+  <content>Catalog.Контрагенты</content>
 </mdclass:Subsystem>
