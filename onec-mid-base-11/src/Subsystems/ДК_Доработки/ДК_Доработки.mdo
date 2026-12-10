@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9dc9ed71-09d3-4c63-860e-13e5e93df451">
+  <name>ДК_Доработки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Доработки</value>
+  </synonym>
+  <comment>ДЗ-13-7. Пшенов ЕВ. 10.12.2026 Служебная подсистема для доработок</comment>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>Catalog.ДК_КонтактныеЛица</content>
+  <content>Catalog.ДК_Должности</content>
+</mdclass:Subsystem>
