@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a68f2175-48b1-46d1-b3b5-b7032d5fc33e">
+  <producedTypes>
+    <refType typeId="bc8be728-b1f6-4c99-9723-65c22513188a" valueTypeId="49d2339d-7eb6-403c-b64e-071ba3310b2f"/>
+    <listType typeId="23916481-bf64-4956-86e8-405ebd5c7c08" valueTypeId="c5dba4fb-8fab-4bde-a89a-17558ac39bbf"/>
+    <managerType typeId="53d93297-8908-462d-80b3-85e81752f84a" valueTypeId="40a65664-15ce-4458-80dd-e673dba18120"/>
+  </producedTypes>
+  <name>ДК_СтатусЗаказа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статус заказа</value>
+  </synonym>
+  <comment>Домашка 12-4. Пшенов ЕВ. 11.09.2026</comment>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="a767fee3-8ff3-44b5-9fcb-f81f2da6ac46">
+    <name>ВРаботе</name>
+    <synonym>
+      <key>ru</key>
+      <value>В работе</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fcd2b04c-83b8-4988-a801-f118baa67a4a">
+    <name>ОбратитьВнимание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обратить внимание</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3a4f802a-5502-4ecd-a8b6-65cdc0c0892e">
+    <name>Выполнен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выполнен</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

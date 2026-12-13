@@ -10,4 +10,5 @@
   <content>Catalog.ДК_КонтактныеЛица</content>
   <content>Catalog.ДК_Должности</content>
   <content>Catalog.Контрагенты</content>
+  <content>Enum.ДК_СтатусЗаказа</content>
 </mdclass:Subsystem>

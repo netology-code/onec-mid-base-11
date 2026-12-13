@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0d0647f9-b8a7-423c-a24e-f068ad311a0d">
+  <name>ДК_ДоработкиИнтерфейсаСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Доработки интерфейса сервер</value>
+  </synonym>
+  <comment>Пшенов Е. 13.12.2026 Модуль для работы с формами</comment>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>
