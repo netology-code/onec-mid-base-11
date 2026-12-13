@@ -85,6 +85,10 @@
   <items xsi:type="form:FormField">
     <name>Владелец</name>
     <id>7</id>
+    <title>
+      <key>ru</key>
+      <value>Контраген</value>
+    </title>
     <visible>true</visible>
     <enabled>true</enabled>
     <userVisible>
