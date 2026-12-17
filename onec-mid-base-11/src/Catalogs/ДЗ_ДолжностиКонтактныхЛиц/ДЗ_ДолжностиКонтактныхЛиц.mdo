@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8ad93621-12a0-44e3-93ce-bb8dfe698a33">
+  <producedTypes>
+    <objectType typeId="f2f6ee89-7995-47b5-98a3-44e48c3fbd1c" valueTypeId="0b062918-dc09-4f16-bfe8-075cfd1493d4"/>
+    <refType typeId="d579ae41-8966-41ee-b756-0cbb0cf6e70d" valueTypeId="084fca64-866a-4e0d-8dd6-fadcfb10cbd8"/>
+    <selectionType typeId="6fe7a0fc-fe33-4d72-bd9f-6f5d183ec491" valueTypeId="14237ea8-86ca-44cd-99c1-7e83022aee00"/>
+    <listType typeId="f7ee0c4b-e22a-4369-899c-88e5806a530f" valueTypeId="7762d05d-3d7f-4cea-a376-359a41abcf88"/>
+    <managerType typeId="91de0d9c-eb0d-46cd-9b02-371e1d7c1773" valueTypeId="bb332f51-0539-4443-be57-829f6768a23b"/>
+  </producedTypes>
+  <name>ДЗ_ДолжностиКонтактныхЛиц</name>
+  <synonym>
+    <key>ru</key>
+    <value>Должности контактных лиц</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ДЗ_ДолжностиКонтактныхЛиц.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ДЗ_ДолжностиКонтактныхЛиц.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Должность контактного лица</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Должности контактных лиц</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
